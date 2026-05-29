@@ -1,0 +1,6 @@
+{
+  "name": "ShopSphere",
+  "description": "A visually stunning e-commerce platform featuring active product listings, secure JWT auth, checkout simulators, a comprehensive admin dashboard, and server-side AI-powered product recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
